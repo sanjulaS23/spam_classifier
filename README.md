@@ -1,7 +1,7 @@
 # Spam Email Classifier
 
 This project is a Machine Learning application designed to classify emails as **Spam** or **Ham** (not spam) using Natural Language Processing (NLP) techniques.
-
+![Project Demo](demo.png) 
 ## Features
 - **Preprocessing:** Cleans email text by removing punctuation, stop words, and converting to lowercase.
 - **Modeling:** Uses a Naive Bayes classifier to achieve high accuracy.
