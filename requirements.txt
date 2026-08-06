@@ -1,1 +1,6 @@
-
+streamlit
+joblib
+scikit-learn
+nltk
+numpy
+pandas
