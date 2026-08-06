@@ -38,5 +38,5 @@ print("Model Accuracy is:", accuracy_score(y_test, predictions))
 
 
 # Save the model and vectorizer
-model = joblib.load('model.pkl')
-vectorizer = joblib.load('vectorizer.pkl')
+joblib.dump(model, '../model.pkl')
+joblib.dump(vectorizer, '../vectorizer.pkl')  
