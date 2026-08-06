@@ -1,7 +1,13 @@
 import streamlit as st
 import joblib
 import string
+import nltk
+
 from nltk.corpus import stopwords
+
+# Download NLTK stopwords
+nltk.download('stopwords')
+
 
 # Let's load the clean_text function we created earlier.
 def clean_text(text):
