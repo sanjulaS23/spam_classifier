@@ -12,9 +12,8 @@ def clean_text(text):
     return text
 
 # Let's load the model and vectorizer we created earlier.
-# (For this you need to save them in model.py first)
-model = joblib.load('../model.pkl') 
-vectorizer = joblib.load('../vectorizer.pkl')
+model = joblib.load('model.pkl')
+vectorizer = joblib.load('vectorizer.pkl')
 
 st.title("Spam Email Classifier")
 user_input = st.text_area("Enter your email here:")
